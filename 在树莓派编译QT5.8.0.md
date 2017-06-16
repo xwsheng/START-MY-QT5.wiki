@@ -67,7 +67,7 @@ QPA backends:
 
 第六步：make -j4(几核选几）
 
-make install
+sudo make install
 
 
 完工：
