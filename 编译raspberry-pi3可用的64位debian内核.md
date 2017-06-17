@@ -10,7 +10,7 @@
 
 2、下载linux内核源码：
 
->git clone —depth=1 -b rip-4.8.y https://github.com/raspberrypi/linux.git(depyh引导符号是2个“-”)
+>git clone —depth=1 -b rip-4.9.y https://github.com/raspberrypi/linux.git(depyh引导符号是2个“-”)
 
 3、编译内核
 
