@@ -38,15 +38,15 @@ EXTRAVERSION = +bilal
 
 再开一个终端窗口，运行：
 
->wget -O raspbian.zip https://downloads.raspberrypi.org/raspbian_lite_latest
+>wget -O raspbian.zip https://downloads.raspberrypi.org/raspbian_latest
 
 >unzip raspbian.zip
 
 使用fdisk检查该镜像文件：
 
->fdisk -l 2017-04-10-raspbian-jessie-lite.img
+>fdisk -l 2017-04-10-raspbian-jessie.img
 
-Disk 2017-04-10-raspbian-jessie-lite.img:1.2GiB,1297862656 bytes,2534888 sectors
+Disk 2017-04-10-raspbian-jessie.img:1.2GiB,1297862656 bytes,2534888 sectors
 
 units:sectors of 1 * 512 = 512 bytes
 
@@ -61,20 +61,20 @@ Disk identifier: 0x84fa8189
 
 Device 					Boot Start  End 	Sectors    Size 	Id 	Type 
 
-2017-04-10-raspbian-jessie-lite.img1	8192	   92159	83968	   41M		c	W95 FAT
+2017-04-10-raspbian-jessie.img1	8192	   92159	83968	   41M		c	W95 FAT
 
-2017-04-10-raspbian-jessie-lite.img2	92160	   2534887	2442728	   1.2G		83	Linux
+2017-04-10-raspbian-jessie.img2	92160	   2534887	2442728	   1.2G		83	Linux
 
 
 挂载主分区：
 
->sudo mount -o loop,offset=47185920 2017-04-10-raspbian-jessie-lite.img /mnt
+>sudo mount -o loop,offset=47185920 2017-04-10-raspbian-jessie.img /mnt
 
 (92160 * 512 = 47185920)
 
 挂载引导分区：
 
-sudo mount -o loop,offset=4194304,sizelimit=47185408 2017-04-10-raspbian-jessie-lite.img /mnt/boot
+sudo mount -o loop,offset=4194304,sizelimit=47185408 2017-04-10-raspbian-jessie.img /mnt/boot
 
 (8192 * 512 = 4194304 ; 92159 * 512 = 47185408)
 
